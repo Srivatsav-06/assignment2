@@ -1,0 +1,20 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "employeeId": "EMP001",
+      "name": "John Doe",
+      "designation": "Software Engineer",
+      "department": "Engineering",
+      "salary": 75000
+    },
+    {
+      "id": 2,
+      "employeeId": "EMP002",
+      "name": "Jane Smith",
+      "designation": "Product Manager",
+      "department": "Product",
+      "salary": 90000
+    }
+  ]
+}
